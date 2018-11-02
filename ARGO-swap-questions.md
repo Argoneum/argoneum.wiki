@@ -1,5 +1,3 @@
-# ARGO swap questions
-
 ### I got my Argoneum for the Argo that I send from new chain. But why my coins from old chain are send too? I thought they must stay in old argo wallet 1.0 because I don´t send it away from this chain?
 
 This is a so called transaction replay and is valid, let's explain how all things work together.
