@@ -16,5 +16,8 @@ The easiest way is to send all coins from *own* wallet to the *same own* wallet 
 
 Now, if you send coins again, they will *not* be sent in the other chain because that other chain has different previous block hash, and such transaction will be invalid in the other chain and rejected. You still can send same coins in the other chain.
 
+### Can such a copy transaction be recovered somehow?
+Transactions are irreversible, but you can ask the receiving party to send your coins back in the other chain. To do so he should have a wallet running in that other chain and import a private key for receiving address (where you have sent coins) to this wallet (`dumpprivkey address`, then `importprivkey key`). Then he is able to send coins back, still keeping them in the other chain, being recorded in the other block.
+
 ### Is it a bug of a feature?
 It's rather a feature explained above. That is why all exchanges on similar forks (say, ETH/ETC or BTC/BCH) replaced user deposit addresses - they made this way a replay protection, preventing undesired results. We considered old Argo chain as dead, so did not include any replay protection for old Argo chain.
